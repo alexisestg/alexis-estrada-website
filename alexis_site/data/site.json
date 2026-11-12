@@ -17,20 +17,6 @@
     ],
     "process": "La selección de una imagen ya es una decisión artística. Al llevarla a la pintura, el conocimiento técnico aporta estructura; la pincelada, el color, la textura, la omisión, la distorsión, los accidentes y las zonas de soporte expuesto responden a lo que esa imagen necesita. Las decisiones técnicas sirven a la experiencia que se busca preservar."
   },
-  "evolution": [
-    {
-      "period": "2021–2022",
-      "text": "Tras una etapa vinculada a la ilustración digital, exploró el carboncillo, el collage, el acrílico y el óleo. La representación y el acabado tenían un peso central, mientras empezaba a preguntarse qué debía comunicar una obra y a conceder más importancia al gesto."
-    },
-    {
-      "period": "2023–2024",
-      "text": "La estancia en Zaragoza amplió sus medios y su forma de trabajar. El dibujo con modelo vivo reforzó el valor del criterio artístico frente a la reproducción exacta. La experiencia personal cobró mayor importancia; el amor, el desamor, la muerte y el temor a perder o soltar formaban parte de las preocupaciones de esta etapa."
-    },
-    {
-      "period": "Hacia 2026",
-      "text": "La investigación de 2024 planteaba abrir espacio a relaciones positivas y experiencias felices. Esa ampliación forma parte del trabajo actual: la experiencia humana puede estar presente en un paisaje o en los objetos que quedan después de un encuentro, sin que una figura humana aparezca en la imagen."
-    }
-  ],
   "cv": {
     "education": [
       {
@@ -116,6 +102,15 @@
         "El alcohol forma parte de esas experiencias. Para el artista, bajar la guardia puede facilitar la conversación y permitir que se digan cosas que de otro modo quedarían sin decir. La vulnerabilidad y la conexión atraviesan estas escenas; entre sus rastros hay un fregadero lleno de latas y botellas vacías."
       ],
       "metaDescription": "CERVEZAS (2026), de Alexis Estrada: un archivo de encuentros con amigos, conversaciones y las huellas materiales de momentos compartidos."
+    },
+    {
+      "id": "struggle",
+      "slug": "struggle",
+      "title": "Struggle",
+      "year": null,
+      "summary": "",
+      "description": [],
+      "metaDescription": "Struggle, serie de Alexis Estrada."
     }
   ],
   "seo": {

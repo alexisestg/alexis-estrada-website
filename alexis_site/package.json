@@ -8,7 +8,9 @@
     "audit:pages": "node scripts/pages-audit.mjs",
     "audit:repo": "node scripts/repo-audit.mjs",
     "start": "node scripts/serve.mjs",
-    "test": "node --test scripts/site.test.mjs scripts/pages.test.mjs"
+    "test": "node --test scripts/site.test.mjs scripts/pages.test.mjs scripts/import-selection.test.mjs"
   },
-  "engines": {"node": ">=20"}
+  "engines": {
+    "node": ">=20"
+  }
 }

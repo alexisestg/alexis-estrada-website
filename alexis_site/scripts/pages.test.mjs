@@ -14,7 +14,8 @@ test('Pages rebuild removes stale private files and preserves local output, incl
   for (const baseUrl of ['https://preview.invalid/repository-preview/','https://preview.invalid/']) {
     const pages = await build({outputDir:path.join(root,'_site'),siteUrl:baseUrl});
     const files = await auditArtifact({baseUrl});
-    assert.equal(pages.size,23); assert.ok(!files.some(file=>file.includes('sources')));
+    assert.equal(pages.size,8+JSON.parse(await readFile(path.join(root,'data/works.json'),'utf8')).filter(w=>w.visible).length+JSON.parse(await readFile(path.join(root,'data/site.json'),'utf8')).projects.length-1); assert.ok(!files.some(file=>file.includes('sources')));
     assert.equal(createHash('sha256').update(await readFile(local)).digest('hex'),before);
   }
 });
+
