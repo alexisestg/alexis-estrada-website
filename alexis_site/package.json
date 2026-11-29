@@ -4,8 +4,8 @@
   "type": "module",
   "scripts": {
     "build": "node scripts/build.mjs",
-    "build:pages": "node scripts/build.mjs --pages",
-    "audit:pages": "node scripts/pages-audit.mjs",
+    "build:pages": "node scripts/cuaderno-pages.mjs",
+    "audit:pages": "node scripts/cuaderno-pages.mjs --audit",
     "audit:repo": "node scripts/repo-audit.mjs",
     "start": "node scripts/serve.mjs",
     "test": "node --test scripts/site.test.mjs scripts/pages.test.mjs scripts/import-selection.test.mjs"

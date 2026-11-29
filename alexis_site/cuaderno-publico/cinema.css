@@ -1,0 +1,37 @@
+/* One universal contemplation layer; artwork pixels retain their own colors. */
+dialog.cinema {position:fixed;inset:0;margin:0;width:100vw;max-width:none;height:100dvh;max-height:none;padding:0;border:0;background:rgba(24,28,25,.12);color:#f8f7f2;overflow:hidden;box-shadow:none;}
+dialog.cinema[open] {display:grid;grid-template-rows:auto minmax(0,1fr) auto;}
+dialog.cinema::backdrop {background:rgba(25,29,27,.76);}
+.cinema .cinema-top {display:flex;align-items:center;justify-content:space-between;gap:12px;padding:12px 20px;background:rgba(30,34,31,.35);}
+.cinema .cinema-title {margin:0;font:14px/1.3 Arial,sans-serif;letter-spacing:.03em;}
+.cinema .viewer-controls {display:flex;align-items:center;justify-content:flex-end;gap:8px;flex-wrap:wrap;}
+.cinema button {min-width:44px;min-height:44px;border:1px solid rgba(255,255,255,.28);border-radius:3px;padding:8px 12px;background:rgba(255,255,255,.06);color:inherit;font-size:14px;cursor:pointer;}
+.cinema button:hover {background:rgba(255,255,255,.13);}
+.cinema button:disabled {opacity:.38;cursor:default;}
+.cinema button:focus-visible,.cinema .viewer-stage:focus-visible {outline:2px solid #fff;outline-offset:3px;}
+.cinema [data-cinema-scale] {min-width:60px;text-align:center;font-size:13px;font-variant-numeric:tabular-nums;}
+.cinema .viewer-stage {position:relative;overflow:hidden;min-width:0;min-height:0;width:100%;height:100%;max-height:none;margin:0;touch-action:none;overscroll-behavior:contain;cursor:zoom-in;}
+.cinema .viewer-stage.is-zoomed {cursor:grab;}
+.cinema .viewer-stage.is-zoomed:active {cursor:grabbing;}
+.cinema .viewer-stage img {position:absolute;left:50%;top:50%;display:block;margin:0;max-width:none!important;max-height:none!important;object-fit:contain;transform-origin:50% 50%;user-select:none;-webkit-user-drag:none;pointer-events:none;filter:none;opacity:1;}
+.cinema .cinema-bottom {padding:8px 20px 12px;background:rgba(30,34,31,.35);font:13px/1.4 Arial,sans-serif;}
+.cinema [data-viewer-caption],.cinema [data-cinema-status],.cinema .cinema-help {margin:3px 0;font-size:13px;}
+.cinema .cinema-help {color:#d1d6cf;font-size:12px;}
+.cinema [data-cinema-retry][hidden] {display:none!important;}
+@media(max-width:600px){.cinema .cinema-top{padding:8px;gap:4px}.cinema .cinema-title{display:none}.cinema .viewer-controls{width:100%;gap:4px;justify-content:center}.cinema button{padding:8px}.cinema [data-cinema-scale]{min-width:50px}.cinema .cinema-bottom{padding:8px 12px}.cinema .cinema-help{font-size:11px}}
+@media(prefers-reduced-motion:reduce){dialog.cinema,dialog.cinema *{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+.cinema.reduced-motion,.cinema.reduced-motion * {animation:none!important;transition:none!important;scroll-behavior:auto!important;}
+/* B: quiet charcoal contemplation only; never a light picture panel. */
+dialog.cinema{background:rgba(21,21,23,.16)}dialog.cinema::backdrop{background:rgba(21,21,23,.88)}
+.cinema .cinema-top,.cinema .cinema-bottom{background:transparent}.cinema button{border-color:rgba(255,255,255,.2);border-radius:0;background:transparent;font-size:12px}.cinema .cinema-title{font:italic 16px Georgia,serif}.cinema .cinema-bottom{color:#d9d7d2}.cinema .viewer-stage{background:transparent}.cinema .cinema-help{color:#b1b0aa}
+
+/* Compact controls: the live zoom percentage is also the reset button. */
+.cinema .cinema-top{justify-content:flex-end}
+.cinema .viewer-controls{flex-wrap:nowrap;gap:4px}
+.cinema [data-cinema-close]{margin-left:12px;border-color:transparent;font-size:26px;line-height:1;padding:8px;min-width:44px;min-height:44px}
+.cinema [data-cinema-reset]{min-width:66px;padding-inline:6px}
+.cinema [data-cinema-scale]{display:block;min-width:0;font-size:12px;pointer-events:none}
+@media(max-width:600px){.cinema .viewer-controls{width:auto;justify-content:flex-end}.cinema [data-cinema-scale]{min-width:0}}
+
+/* Cuaderno: deep green contemplation, unchanged artwork rendering. */
+dialog.cinema{background:rgba(32,37,34,.18);color:#f7f5ef}dialog.cinema::backdrop{background:rgba(32,37,34,.97)}.cinema .cinema-bottom{color:#f7f5ef}.cinema [data-viewer-caption]{font:normal 18px/1.3 Georgia,serif}.cinema .cinema-help,.cinema [data-cinema-status]{color:#cdcbc1;font-size:11px}.cinema button{border-color:transparent}.cinema button:hover{background:rgba(247,245,239,.08)}
