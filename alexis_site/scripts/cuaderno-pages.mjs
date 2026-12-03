@@ -1,6 +1,7 @@
 import fs from 'node:fs/promises';
 import path from 'node:path';
 import {fileURLToPath} from 'node:url';
+import {cleanGalleryMarkup,cleanGalleryRuntime,cleanGalleryStyles} from './gallery-clean.mjs';
 const root=path.dirname(path.dirname(fileURLToPath(import.meta.url)));
 const src=path.join(root,'cuaderno-publico'),dest=path.join(root,'_site');
 const base=new URL((process.env.SITE_URL || 'https://alexisestg.github.io/alexis-estrada-website/').replace(/\/$/,'')+'/');
@@ -50,6 +51,9 @@ for(const f of [...set].sort()){
   let s=b.toString('utf8');
   if(unsafe.test(s))throw Error('Unsafe content: '+f);
   if(!audit){
+   if(f.endsWith('.html'))s=cleanGalleryMarkup(s);
+   if(f==='final.js')s=cleanGalleryRuntime(s);
+   if(f==='final.css')s=cleanGalleryStyles(s);
    s=rew(s);
    if(f.endsWith('.html')&&!/location\.replace\(/.test(s)){
     s=s.replace(/<link\s+rel="canonical"[^>]*>/g,'');
